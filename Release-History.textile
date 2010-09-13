@@ -1,0 +1,40 @@
+h2. Version 0.6
+
+Release date: 2009-07-01
+Authors: Gert van Valkenhoef
+Timeframe: May 2009 - July 2009
+
+Extensions:
+
+ * Integrated Lua scripting
+ * Finished counter-model generation
+ * GUI
+
+h2. Follow-up project (0.4)
+
+Release date: 2008-08-19
+Authors: Gert van Valkenhoef
+Supervisor: Rineke Verbrugge
+Timeframe: Jan 2008 - May 2008
+Context: AI Master minor project
+Credit: 12 ECTS
+
+In this project, Gert has done further work on OOPS, which includes:
+
+    * Refactoring and improvements to testing
+    * Proof of soundness and completeness
+    * Visualization of tableaux and Kripke structures
+    * Evaluation of correctness
+    * Estimation of computational complexity
+    * Empirical test of efficiency
+    * Comparison to other proof systems
+
+h2. Initial version (0.2)
+
+Release date: 2007-05-11
+Authors: Gert van Valkenhoef, Elske van der Vaart
+Timeframe: Mar 2007 - May 2007
+Context: Multi-Agent Systems (AI Master course) project
+Credit: 2 ECTS per person (approximately)
+
+During this initial project, Gert and Elske created the main tableau system ingredients: a parser for modal formulas and a tableau system capable of proving S5n formulas.
