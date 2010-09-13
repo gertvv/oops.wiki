@@ -29,6 +29,10 @@ In this project, Gert has done further work on OOPS, which includes:
     * Empirical test of efficiency
     * Comparison to other proof systems
 
+h2. Version 0.2.1
+
+This version supports '-jar' invocation of OOPS, packaged for use in the MAS(Multi-Agent Systems) 2007-2008 course.
+
 h2. Initial version (0.2)
 
 Release date: 2007-05-11
