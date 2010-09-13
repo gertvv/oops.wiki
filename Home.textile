@@ -1,8 +1,6 @@
-This is OOPS, an Object Oriented Prover for S5n. OOPS was created by Elske van der Vaart and Gert van Valkenhoef in the context of a Multi-Agent Systems course project at the University of Groningen.
+This is OOPS, an Object Oriented Prover for S5n. OOPS was created by Gert van Valkenhoef and Elske van der Vaart in the context of a Multi-Agent Systems course project at the University of Groningen.
 
-Gert has done a follow-up project, 'Elaborations on OOPS' (Jan 2008 - May 2008) as a minor project in his Artificial Intelligence master. The project was supervised by Rineke Verbrugge. The tool has also played a minor role in the MAS 2007-2008 course, thanks to Elske's enthusiasm in designing an assignment around it. Currently (May 2009 - Aug 2009) we are extending OOPS to be more useful as an educational tool.
-
-OOPS makes use of a tableau proof method in order to prove or disprove formulas in the S5n modal logic.
+OOPS makes use of a tableau proof method in order to prove or disprove formulas in the S5n modal logic. OOPS is open source, cross-platform and easy to get running. OOPS is implemented in Java (5.0) and comes with a GUI that enables the visualization of the generated tableaux as well as counter-models. Furthermore, OOPS comes with an integrated scripting language (Lua) that allows powerful interactions with the tableau generator.
 
 Please note: analysis during the 'Elaborations on OOPS' project has shown that the proof method employed by OOPS is in EXPTIME. However we believe that some of the features implemented during the same project may still make the tool worthwhile (e.g. visualization of tableaux, generation of counter models).
 
