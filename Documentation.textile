@@ -1,3 +1,7 @@
+The following paper was published:
+
+# Gert van Valkenhoef, Elske van der Vaart and Rineke Verbrugge (2009). OOPS: An S5n Prover for Educational Settings. In Proceedings of the 6th Workshop on Methods for Modalities (M4M-6), Copenhagen (Denmark), November 2009. To appear in Elsevier ENTCS. ["Full Text (PDF)":http://cloud.github.com/downloads/gertvv/oops/m4m6-oops.pdf; "Presentation (PDF)":http://cloud.github.com/downloads/gertvv/oops/presentation.pdf]
+
 The following reports are currently available as documentation:
 
 # "Elaborations on OOPS":http://cloud.github.com/downloads/gertvv/oops/elaborations.pdf - final report of the follow-up project, 2008-06-26
