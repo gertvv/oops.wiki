@@ -9,3 +9,4 @@ We have several ideas for future enhancements of OOPS. These include:
  ** Model checking
  ** Bisimulation
  * Keyboard-interactive scripts in the GUI
+ * Implement an example agent using OOPS in Lua
