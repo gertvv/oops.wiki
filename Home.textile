@@ -5,3 +5,7 @@ OOPS makes use of a tableau proof method in order to prove or disprove formulas 
 Please note: analysis during the 'Elaborations on OOPS' project has shown that the proof method employed by OOPS is in EXPTIME. However we believe that some of the features implemented during the same project may still make the tool worthwhile (e.g. visualization of tableaux, generation of counter models).
 
 To encourage future work on OOPS, the source code is available under the GNU General Public License (GNU GPL).
+
+h2. Current Release
+
+The current release is version 0.6, made available on 2009-07-01. See 'downloads' to get this version and/or the associated source code.
