@@ -1,3 +1,10 @@
+h2. Version 0.6.1
+
+Release date: 2009-11-09
+Author: Gert van Valkenhoef
+
+Now releasing as a jar-with-dependencies thanks to moving the build over to Maven2. This means one-click run from the released ZIP file is now possible. Previously it was necessary to unpack the entire archive to a new directory.
+
 h2. Version 0.6
 
 Release date: 2009-07-01
