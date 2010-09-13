@@ -1,3 +1,9 @@
+h2. Version 0.6.3
+
+Release date: 2009-11-29
+
+ * Now reporting when the Lua compiler fails due to a syntax error. Unfortunately, this doesn't include where the error occurred, as I don't know how to get that information (luaj needs more documentation).
+
 h2. Version 0.6.2
 
 Release date: 2009-11-11
