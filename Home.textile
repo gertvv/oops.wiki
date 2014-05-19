@@ -12,6 +12,6 @@ The current release is version 0.6.4, made available on 2014-05-19 (a minor patc
 
 h2. Next Release
 
-In 2012, Lourens Elzinga and Rik Timmers (with some help from Wouter Reckman) extended OOPS to handle many other axiom systems. They have also made some other improvements (e.g. a syntax-highlighting editor). To my shame, I have not yet released these changes. See their [project page](http://www.ai.rug.nl/mas/finishedprojects/2012/eoops/oops.comlu.com/) for documentation.
+In 2012, Lourens Elzinga and Rik Timmers (with some help from Wouter Reckman) extended OOPS to handle many other axiom systems. They have also made some other improvements (e.g. a syntax-highlighting editor). To my shame, I have not yet released these changes. See their "project page":http://www.ai.rug.nl/mas/finishedprojects/2012/eoops/oops.comlu.com/ for documentation.
 
 See the "extensions" branch if you want to give it a try. As I understand, there are some issues to be resolved with the new editor.
