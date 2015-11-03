@@ -8,4 +8,4 @@ To encourage future work on OOPS, the source code is available under the GNU Gen
 
 h2. Current Release
 
-See 'Releases' to get the current version and/or the associated source code.
+See [Releases](https://github.com/gertvv/oops/releases) to get the current version and/or the associated source code.
