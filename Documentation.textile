@@ -4,7 +4,7 @@ The following paper was published:
 
 The following reports are currently available as documentation:
 
-# "Elaborations on OOPS":http://cloud.github.com/downloads/gertvv/oops/elaborations.pdf - final report of the follow-up project, 2008-06-26
+# "Elaborations on OOPS":blob:https://github.com/5339d4a2-3bff-4419-9f5b-7da4febb711e - final report of the follow-up project, 2008-06-26
 # "OOPS - Object Oriented Prover for S5n corrected version":http://cloud.github.com/downloads/gertvv/oops/report-v2.pdf - original report with some corrections, 2008-02-15
 # "OOPS - Object Oriented Prover for S5n":http://cloud.github.com/downloads/gertvv/oops/report.pdf - our original report describing OOPS, 2007-05-16
 
